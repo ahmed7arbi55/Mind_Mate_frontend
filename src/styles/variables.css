@@ -1,0 +1,32 @@
+:root {
+  --color-primary: #4A90E2;
+  --color-secondary: #7ED321;
+  --color-accent: #B8A1E3;
+  --color-background: #F7F9FC;
+  --color-card-bg: #FFFFFF;
+  --color-text-main: #1F2937;
+  --color-text-light: #6B7280;
+
+  --color-mood-happy: #7ED321;
+  --color-mood-calm: #4A90E2;
+  --color-mood-sad: #5C6BC0;
+  --color-mood-angry: #F5A623;
+
+  --font-family-main: 'Inter', sans-serif;
+  
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  --border-radius: 12px;
+  --transition-speed: 0.3s ease;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family-main);
+  background-color: var(--color-background);
+  color: var(--color-text-main);
+}
